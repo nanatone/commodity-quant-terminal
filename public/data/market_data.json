@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30 22:15:41 CST",
+  "lastUpdated": "2026-12-01 04:14:13 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -26,8 +26,8 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "104.30",
-      "change": "+0.25%",
+      "value": "104.52",
+      "change": "+0.46%",
       "trend": "up",
       "signal": "美元偏强震荡",
       "spark": [
@@ -37,7 +37,7 @@
         103.7,
         103.78,
         104.04,
-        104.3
+        104.52
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -63,8 +63,8 @@
       "id": "gold_oil",
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
-      "value": "43.2x",
-      "change": "-1.0x",
+      "value": "44.2x",
+      "change": "+0.0x",
       "trend": "down",
       "signal": "工业通胀修复",
       "spark": [
@@ -74,7 +74,7 @@
         43.0,
         42.3,
         44.2,
-        43.2
+        44.2
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
     },
@@ -82,10 +82,10 @@
       "id": "cop_gold",
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
-      "value": "3.36",
-      "change": "+0.00",
-      "trend": "up",
-      "signal": "全球制造业回暖",
+      "value": "3.35",
+      "change": "-0.01",
+      "trend": "down",
+      "signal": "避险强于顺周期",
       "spark": [
         3.46,
         3.42,
@@ -93,7 +93,7 @@
         3.34,
         3.33,
         3.36,
-        3.36
+        3.35
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
     }
