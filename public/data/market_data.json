@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02 00:28:24 CST",
+  "lastUpdated": "2026-12-02 05:51:29 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -7,17 +7,17 @@
       "id": "tips10y",
       "name": "10Y TIPS 实际利率",
       "code": "FRED: DFII10",
-      "value": "2.79%",
-      "change": "+6 bps",
-      "trend": "up",
-      "signal": "实际利率上行·留意估值压制",
+      "value": "2.78%",
+      "change": "-1 bps",
+      "trend": "down",
+      "signal": "实际利率回落·利多金铜",
       "spark": [
-        2.88,
         2.77,
         2.79,
         2.79,
         2.73,
-        2.79
+        2.79,
+        2.78
       ],
       "desc": "实际利率下行压制美元持有成本，支撑黄金及高弹性资源品估值扩张"
     },
@@ -25,9 +25,9 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "104.13",
-      "change": "-0.29%",
-      "trend": "down",
+      "value": "104.64",
+      "change": "+0.20%",
+      "trend": "up",
       "signal": "美元偏强震荡",
       "spark": [
         104.32,
@@ -36,7 +36,7 @@
         103.78,
         104.04,
         104.43,
-        104.13
+        104.64
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -503,14 +503,14 @@
       "commodity": "氧化铝 / 绿电铝",
       "price": 21.17,
       "changePct": 0.62,
-      "volRatio60m": 0.81,
+      "volRatio60m": 0.84,
       "dailyGreenAboveMid": false,
       "distFromMidAtr": 1.83,
       "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "氧化铝140万吨/绿电铝305万吨",
       "resonanceScore": 70,
       "positionAction": "Halve (破阳线豁免减半)",
-      "ruleNote": "60m量比 0.81x，距MID 1.83 ATR，日线收阴或未站稳MID；申万铝 +0.57%"
+      "ruleNote": "日线5日量比(兜底) 0.84x，距MID 1.83 ATR，日线收阴或未站稳MID；申万铝 +0.57%"
     },
     {
       "code": "920807.BJ",
