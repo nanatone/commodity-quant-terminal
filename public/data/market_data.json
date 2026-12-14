@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12 08:30:05 CST",
+  "lastUpdated": "2026-12-14 22:43:48 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -26,18 +26,18 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "105.49",
-      "change": "-0.17%",
-      "trend": "down",
+      "value": "105.74",
+      "change": "+0.23%",
+      "trend": "up",
       "signal": "美元偏强震荡",
       "spark": [
-        105.04,
         104.95,
         104.65,
         104.73,
         104.57,
         105.68,
-        105.49
+        105.49,
+        105.74
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -64,18 +64,18 @@
       "id": "gold_oil",
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
-      "value": "48.8x",
-      "change": "+3.3x",
-      "trend": "up",
-      "signal": "避险溢价走扩",
+      "value": "47.4x",
+      "change": "-1.4x",
+      "trend": "down",
+      "signal": "工业通胀修复",
       "spark": [
-        44.6,
         46.0,
         46.9,
         46.0,
         46.9,
         45.5,
-        48.8
+        48.8,
+        47.4
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
     },
@@ -83,18 +83,18 @@
       "id": "cop_gold",
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
-      "value": "3.22",
-      "change": "-0.06",
+      "value": "3.18",
+      "change": "-0.04",
       "trend": "down",
       "signal": "避险强于顺周期",
       "spark": [
-        3.33,
         3.28,
         3.23,
         3.25,
         3.25,
         3.28,
-        3.22
+        3.22,
+        3.18
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
     }
@@ -105,25 +105,25 @@
       "sector": "贵金属",
       "name": "SHFE 黄金 / COMEX Gold",
       "code": "AU2702 / Au99.99",
-      "futuresPrice": 789.66,
-      "spotPrice": 789.99,
+      "futuresPrice": 799.68,
+      "spotPrice": 797.51,
       "unit": "元/克",
-      "changePct": -3.04,
-      "basis": 0.33,
-      "basisPct": 0.04,
-      "structure": "Back (现货升水)",
+      "changePct": -0.56,
+      "basis": -2.17,
+      "basisPct": -0.27,
+      "structure": "Contango (期货升水)",
       "invLevel": "18.5%",
       "invPercentile": 18.5,
       "invWeeklyChange": "-0.0%",
       "cycleStage": "央行购金+降息共振",
       "firstHandNote": "水贝批发市场投资金条加工费回升至+12元/克，上海金溢价维持正值，亚洲实金买盘依然坚挺。",
       "forwardCurve": [
-        789.99,
-        786.04,
-        788.24,
-        789.66,
-        791.46,
-        793.38
+        797.51,
+        798.0,
+        799.18,
+        799.68,
+        801.6,
+        803.82
       ],
       "basisHistory": [
         {
@@ -153,7 +153,7 @@
         },
         {
           "date": "本周",
-          "basis": 0.33,
+          "basis": -2.17,
           "inv": 18.5
         }
       ]
@@ -163,25 +163,25 @@
       "sector": "有色金属",
       "name": "SHFE 阴极铜 / LME Copper",
       "code": "CU2701 / 近月CU2612",
-      "futuresPrice": 92180,
-      "spotPrice": 95810,
+      "futuresPrice": 91020,
+      "spotPrice": 93950,
       "unit": "元/吨",
-      "changePct": -1.61,
-      "basis": 3630,
-      "basisPct": 3.94,
+      "changePct": -1.94,
+      "basis": 2930,
+      "basisPct": 3.22,
       "structure": "Deep Back (极度升水)",
       "invLevel": "14.2%",
       "invPercentile": 14.2,
-      "invWeeklyChange": "+455.5%",
+      "invWeeklyChange": "+1023.6%",
       "cycleStage": "主动去库尾声 -> 补库启动",
       "firstHandNote": "进口铜精矿TC现货指数跌破6.5美元/干吨，华东主流冶炼厂联合检修落地，下游线缆与特高压变压器排产环比+14%。",
       "forwardCurve": [
-        95810,
-        95810,
-        92180,
-        90150,
-        89870,
-        89740
+        93950,
+        93950,
+        91020,
+        88530,
+        88360,
+        88250
       ],
       "basisHistory": [
         {
@@ -211,7 +211,7 @@
         },
         {
           "date": "本周",
-          "basis": 3630,
+          "basis": 2930,
           "inv": 14.2
         }
       ]
@@ -221,25 +221,25 @@
       "sector": "有色金属",
       "name": "SHFE 氧化铝 / 电解铝",
       "code": "AO2702 / 近月AO2612",
-      "futuresPrice": 2626,
+      "futuresPrice": 2628,
       "spotPrice": 2600,
       "unit": "元/吨",
-      "changePct": 0.69,
-      "basis": -26,
-      "basisPct": -0.99,
+      "changePct": -0.08,
+      "basis": -28,
+      "basisPct": -1.07,
       "structure": "Contango (期货升水)",
       "invLevel": "8.4%",
       "invPercentile": 8.4,
-      "invWeeklyChange": "+0.0%",
+      "invWeeklyChange": "-0.0%",
       "cycleStage": "现货逼仓 / 供给刚性短缺",
       "firstHandNote": "几内亚铝土矿发运受雨季余波及港口检修影响，晋豫国产矿复产缓慢，西南电解铝厂冬储补库迫切，现货一口价成交跳涨。",
       "forwardCurve": [
         2600,
         2600,
-        2624,
-        2626,
-        2638,
-        2647
+        2628,
+        2628,
+        2640,
+        2654
       ],
       "basisHistory": [
         {
@@ -269,7 +269,7 @@
         },
         {
           "date": "本周",
-          "basis": -26,
+          "basis": -28,
           "inv": 8.4
         }
       ]
@@ -279,12 +279,12 @@
       "sector": "能源化工",
       "name": "INE 原油 / WTI Crude",
       "code": "SC2702 / 近月SC2701",
-      "futuresPrice": 558.2,
-      "spotPrice": 569.2,
+      "futuresPrice": 546.4,
+      "spotPrice": 562.8,
       "unit": "元/桶",
-      "changePct": -3.87,
-      "basis": 11.0,
-      "basisPct": 1.97,
+      "changePct": -4.73,
+      "basis": 16.4,
+      "basisPct": 3.0,
       "structure": "Deep Back (极度升水)",
       "invLevel": "31.0%",
       "invPercentile": 31.0,
@@ -292,12 +292,12 @@
       "cycleStage": "地缘溢价 + 库欣低库存",
       "firstHandNote": "山东地炼常减压开工率回升至61.8%，主营炼厂柴油裂解价差企稳，中东OSP官价小幅上调0.3美元/桶。",
       "forwardCurve": [
-        569.2,
-        569.2,
-        558.2,
-        553.9,
-        548.5,
-        543.5
+        562.8,
+        562.8,
+        546.4,
+        542.4,
+        538.8,
+        535.4
       ],
       "basisHistory": [
         {
@@ -327,7 +327,7 @@
         },
         {
           "date": "本周",
-          "basis": 11.0,
+          "basis": 16.4,
           "inv": 31
         }
       ]
@@ -337,25 +337,25 @@
       "sector": "黑色建材",
       "name": "SHFE 螺纹钢 / 铁矿石",
       "code": "RB2705 / 近月RB2612",
-      "futuresPrice": 2969,
-      "spotPrice": 3065,
+      "futuresPrice": 2938,
+      "spotPrice": 3001,
       "unit": "元/吨",
-      "changePct": -1.36,
-      "basis": 96,
-      "basisPct": 3.23,
+      "changePct": -1.48,
+      "basis": 63,
+      "basisPct": 2.14,
       "structure": "Deep Back (极度升水)",
       "invLevel": "46.5%",
       "invPercentile": 46.5,
-      "invWeeklyChange": "+33.7%",
+      "invWeeklyChange": "+38.0%",
       "cycleStage": "淡季累库观察期",
       "firstHandNote": "247家钢厂高炉铁水日均产量234.5万吨，北方赶工进入尾声，贸易商冬储意愿偏谨慎，等待钢厂出台保价政策。",
       "forwardCurve": [
-        3065,
-        3065,
-        3036,
-        2946,
-        2950,
-        2969
+        3001,
+        3001,
+        3021,
+        2919,
+        2913,
+        2934
       ],
       "basisHistory": [
         {
@@ -385,7 +385,7 @@
         },
         {
           "date": "本周",
-          "basis": 96,
+          "basis": 63,
           "inv": 46.5
         }
       ]
@@ -455,128 +455,128 @@
       "name": "紫金矿业",
       "board": "主板 (10cm)",
       "commodity": "铜 / 黄金",
-      "price": 24.76,
-      "changePct": -1.59,
-      "volRatio60m": 0.89,
+      "price": 25.0,
+      "changePct": 0.97,
+      "volRatio60m": 0.7,
       "dailyGreenAboveMid": true,
-      "distFromMidAtr": 0.29,
+      "distFromMidAtr": 0.64,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "矿产铜107万吨/金72吨",
-      "resonanceScore": 83,
+      "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.89x，距MID 0.29 ATR，日线阳线站稳MID；申万铜 -1.39%"
+      "ruleNote": "60m量比 0.70x，距MID 0.64 ATR，日线阳线站稳MID；申万铜 +0.76%"
     },
     {
       "code": "300139.SZ",
       "name": "晓程科技",
       "board": "创业板 (20cm)",
       "commodity": "黄金 (加纳金矿)",
-      "price": 35.78,
-      "changePct": -4.56,
-      "volRatio60m": 0.94,
-      "dailyGreenAboveMid": true,
-      "distFromMidAtr": 0.09,
-      "exp2Trend": "站上MID转强",
+      "price": 35.55,
+      "changePct": -0.64,
+      "volRatio60m": 0.51,
+      "dailyGreenAboveMid": false,
+      "distFromMidAtr": 0.0,
+      "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "海外三大金矿100%权益",
-      "resonanceScore": 80,
+      "resonanceScore": 70,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.94x，距MID 0.09 ATR，日线阳线站稳MID；申万黄金 -3.98%"
+      "ruleNote": "60m量比 0.51x，距MID 0.00 ATR，日线收阴或未站稳MID；申万黄金 +1.55%"
     },
     {
       "code": "920088.BJ",
       "name": "科力股份",
       "board": "北交所 (30cm)",
       "commodity": "原油 / 油田工程技术",
-      "price": 29.68,
-      "changePct": -3.29,
-      "volRatio60m": 0.86,
+      "price": 29.7,
+      "changePct": 0.07,
+      "volRatio60m": 0.72,
       "dailyGreenAboveMid": false,
-      "distFromMidAtr": 1.2,
+      "distFromMidAtr": 1.12,
       "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "中石油/CNOOC核心油服商",
-      "resonanceScore": 65,
+      "resonanceScore": 70,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.86x，距MID 1.20 ATR，日线收阴或未站稳MID；申万油服工程 -0.08%"
+      "ruleNote": "60m量比 0.72x，距MID 1.12 ATR，日线收阴或未站稳MID；申万油服工程 +1.24%"
     },
     {
       "code": "000807.SZ",
       "name": "云铝股份",
       "board": "主板 (10cm)",
       "commodity": "氧化铝 / 绿电铝",
-      "price": 19.9,
-      "changePct": -2.26,
-      "volRatio60m": 0.78,
+      "price": 20.04,
+      "changePct": 0.7,
+      "volRatio60m": 0.6,
       "dailyGreenAboveMid": false,
-      "distFromMidAtr": 1.7,
+      "distFromMidAtr": 1.34,
       "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "氧化铝140万吨/绿电铝305万吨",
-      "resonanceScore": 65,
+      "resonanceScore": 70,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.78x，距MID 1.70 ATR，日线收阴或未站稳MID；申万铝 -1.49%"
+      "ruleNote": "60m量比 0.60x，距MID 1.34 ATR，日线收阴或未站稳MID；申万铝 +1.54%"
     },
     {
       "code": "920807.BJ",
       "name": "奔朗新材",
       "board": "北交所 (30cm)",
       "commodity": "钨 / 超硬材料稀土永磁",
-      "price": 7.24,
-      "changePct": -2.56,
-      "volRatio60m": 0.57,
-      "dailyGreenAboveMid": false,
-      "distFromMidAtr": 0.12,
-      "exp2Trend": "跌破MID弱势整理",
+      "price": 7.32,
+      "changePct": 1.1,
+      "volRatio60m": 0.96,
+      "dailyGreenAboveMid": true,
+      "distFromMidAtr": 0.03,
+      "exp2Trend": "站上MID转强",
       "selfSufficiency": "金刚石/硬质合金工具龙头",
-      "resonanceScore": 62,
+      "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.57x，距MID 0.12 ATR，日线收阴或未站稳MID；申万小金属 -2.04%"
+      "ruleNote": "60m量比 0.96x，距MID 0.03 ATR，日线阳线站稳MID；申万小金属 +0.31%"
     },
     {
       "code": "300191.SZ",
       "name": "潜能恒信",
       "board": "创业板 (20cm)",
       "commodity": "原油 (渤海/南海油气区块)",
-      "price": 20.54,
-      "changePct": -1.49,
-      "volRatio60m": 0.98,
+      "price": 20.86,
+      "changePct": 1.56,
+      "volRatio60m": 0.67,
       "dailyGreenAboveMid": true,
-      "distFromMidAtr": 0.12,
+      "distFromMidAtr": 0.52,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "油气勘探开发分成权益",
-      "resonanceScore": 83,
+      "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.98x，距MID 0.12 ATR，日线阳线站稳MID；申万石油石化 -0.29%"
+      "ruleNote": "60m量比 0.67x，距MID 0.52 ATR，日线阳线站稳MID；申万石油石化 +0.74%"
     },
     {
       "code": "688122.SH",
       "name": "西部超导",
       "board": "科创板 (20cm)",
       "commodity": "战略金属 (高端钛合金/超导)",
-      "price": 45.74,
-      "changePct": -1.87,
-      "volRatio60m": 0.89,
-      "dailyGreenAboveMid": false,
-      "distFromMidAtr": 1.47,
+      "price": 47.13,
+      "changePct": 3.04,
+      "volRatio60m": 0.73,
+      "dailyGreenAboveMid": true,
+      "distFromMidAtr": 1.84,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "军用钛材与超导磁体寡头",
-      "resonanceScore": 62,
+      "resonanceScore": 82,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.89x，距MID 1.47 ATR，日线收阴或未站稳MID；申万小金属 -2.04%"
+      "ruleNote": "60m量比 0.73x，距MID 1.84 ATR，日线阳线站稳MID；申万小金属 +0.31%"
     },
     {
       "code": "600547.SH",
       "name": "山东黄金",
       "board": "主板 (10cm)",
       "commodity": "黄金",
-      "price": 24.28,
-      "changePct": -3.99,
-      "volRatio60m": 0.96,
-      "dailyGreenAboveMid": false,
-      "distFromMidAtr": 0.27,
+      "price": 24.9,
+      "changePct": 2.55,
+      "volRatio60m": 0.44,
+      "dailyGreenAboveMid": true,
+      "distFromMidAtr": 0.8,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "矿产金约45吨",
-      "resonanceScore": 68,
+      "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.96x，距MID 0.27 ATR，日线收阴或未站稳MID；申万黄金 -3.98%"
+      "ruleNote": "60m量比 0.44x，距MID 0.80 ATR，日线阳线站稳MID；申万黄金 +1.55%"
     }
   ],
   "fieldNotes": [
