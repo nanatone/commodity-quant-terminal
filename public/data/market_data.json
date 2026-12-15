@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 03:46:01 CST",
+  "lastUpdated": "2026-12-16 07:41:41 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -7,18 +7,18 @@
       "id": "tips10y",
       "name": "10Y TIPS 实际利率",
       "code": "FRED: DFII10",
-      "value": "2.79%",
+      "value": "2.78%",
       "change": "-1 bps",
       "trend": "down",
       "signal": "实际利率回落·利多金铜",
       "spark": [
-        2.95,
         2.9,
         2.89,
         2.88,
         2.81,
         2.8,
-        2.79
+        2.79,
+        2.78
       ],
       "desc": "实际利率下行压制美元持有成本，支撑黄金及高弹性资源品估值扩张"
     },
@@ -26,18 +26,18 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "105.87",
-      "change": "-0.04%",
+      "value": "105.81",
+      "change": "-0.00%",
       "trend": "down",
       "signal": "美元偏强震荡",
       "spark": [
-        104.65,
         104.73,
         104.57,
         105.68,
         105.49,
         105.92,
-        105.87
+        105.82,
+        105.81
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -65,16 +65,16 @@
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
       "value": "49.2x",
-      "change": "+1.5x",
-      "trend": "up",
-      "signal": "避险溢价走扩",
+      "change": "+0.0x",
+      "trend": "down",
+      "signal": "工业通胀修复",
       "spark": [
-        46.9,
         46.0,
         46.9,
         45.5,
         48.8,
         47.7,
+        49.2,
         49.2
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
@@ -84,16 +84,16 @@
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
       "value": "3.15",
-      "change": "-0.02",
-      "trend": "down",
-      "signal": "避险强于顺周期",
+      "change": "+0.01",
+      "trend": "up",
+      "signal": "全球制造业回暖",
       "spark": [
-        3.23,
         3.25,
         3.25,
         3.28,
         3.22,
         3.17,
+        3.14,
         3.15
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
