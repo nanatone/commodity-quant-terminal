@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15 03:55:52 CST",
+  "lastUpdated": "2026-12-15 11:36:33 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -7,18 +7,18 @@
       "id": "tips10y",
       "name": "10Y TIPS 实际利率",
       "code": "FRED: DFII10",
-      "value": "2.80%",
+      "value": "2.79%",
       "change": "-1 bps",
       "trend": "down",
       "signal": "实际利率回落·利多金铜",
       "spark": [
-        2.91,
         2.95,
         2.9,
         2.89,
         2.88,
         2.81,
-        2.8
+        2.8,
+        2.79
       ],
       "desc": "实际利率下行压制美元持有成本，支撑黄金及高弹性资源品估值扩张"
     },
@@ -26,18 +26,18 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "105.87",
-      "change": "+0.36%",
-      "trend": "up",
+      "value": "105.90",
+      "change": "-0.02%",
+      "trend": "down",
       "signal": "美元偏强震荡",
       "spark": [
-        104.95,
         104.65,
         104.73,
         104.57,
         105.68,
         105.49,
-        105.87
+        105.92,
+        105.9
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -64,18 +64,18 @@
       "id": "gold_oil",
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
-      "value": "47.4x",
-      "change": "-1.4x",
-      "trend": "down",
-      "signal": "工业通胀修复",
+      "value": "48.0x",
+      "change": "+0.3x",
+      "trend": "up",
+      "signal": "避险溢价走扩",
       "spark": [
-        46.0,
         46.9,
         46.0,
         46.9,
         45.5,
         48.8,
-        47.4
+        47.7,
+        48.0
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
     },
@@ -83,18 +83,18 @@
       "id": "cop_gold",
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
-      "value": "3.18",
-      "change": "-0.04",
+      "value": "3.14",
+      "change": "-0.03",
       "trend": "down",
       "signal": "避险强于顺周期",
       "spark": [
-        3.28,
         3.23,
         3.25,
         3.25,
         3.28,
         3.22,
-        3.18
+        3.17,
+        3.14
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
     }
@@ -457,14 +457,14 @@
       "commodity": "铜 / 黄金",
       "price": 25.0,
       "changePct": 0.97,
-      "volRatio60m": 0.7,
+      "volRatio60m": 0.51,
       "dailyGreenAboveMid": true,
       "distFromMidAtr": 0.64,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "矿产铜107万吨/金72吨",
       "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.70x，距MID 0.64 ATR，日线阳线站稳MID；申万铜 +0.76%"
+      "ruleNote": "60m量比 0.51x，距MID 0.64 ATR，日线阳线站稳MID；申万铜 +0.76%"
     },
     {
       "code": "300139.SZ",
@@ -473,14 +473,14 @@
       "commodity": "黄金 (加纳金矿)",
       "price": 35.55,
       "changePct": -0.64,
-      "volRatio60m": 0.51,
+      "volRatio60m": 0.77,
       "dailyGreenAboveMid": false,
       "distFromMidAtr": 0.0,
       "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "海外三大金矿100%权益",
       "resonanceScore": 70,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.51x，距MID 0.00 ATR，日线收阴或未站稳MID；申万黄金 +1.55%"
+      "ruleNote": "60m量比 0.77x，距MID 0.00 ATR，日线收阴或未站稳MID；申万黄金 +1.55%"
     },
     {
       "code": "920088.BJ",
@@ -489,14 +489,14 @@
       "commodity": "原油 / 油田工程技术",
       "price": 29.7,
       "changePct": 0.07,
-      "volRatio60m": 0.72,
+      "volRatio60m": 0.29,
       "dailyGreenAboveMid": false,
       "distFromMidAtr": 1.12,
       "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "中石油/CNOOC核心油服商",
       "resonanceScore": 70,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.72x，距MID 1.12 ATR，日线收阴或未站稳MID；申万油服工程 +1.24%"
+      "ruleNote": "60m量比 0.29x，距MID 1.12 ATR，日线收阴或未站稳MID；申万油服工程 +1.24%"
     },
     {
       "code": "000807.SZ",
@@ -505,14 +505,14 @@
       "commodity": "氧化铝 / 绿电铝",
       "price": 20.04,
       "changePct": 0.7,
-      "volRatio60m": 0.6,
+      "volRatio60m": 0.4,
       "dailyGreenAboveMid": false,
       "distFromMidAtr": 1.34,
       "exp2Trend": "跌破MID弱势整理",
       "selfSufficiency": "氧化铝140万吨/绿电铝305万吨",
       "resonanceScore": 70,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.60x，距MID 1.34 ATR，日线收阴或未站稳MID；申万铝 +1.54%"
+      "ruleNote": "60m量比 0.40x，距MID 1.34 ATR，日线收阴或未站稳MID；申万铝 +1.54%"
     },
     {
       "code": "920807.BJ",
@@ -521,14 +521,14 @@
       "commodity": "钨 / 超硬材料稀土永磁",
       "price": 7.32,
       "changePct": 1.1,
-      "volRatio60m": 0.96,
+      "volRatio60m": 0.38,
       "dailyGreenAboveMid": true,
       "distFromMidAtr": 0.03,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "金刚石/硬质合金工具龙头",
       "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.96x，距MID 0.03 ATR，日线阳线站稳MID；申万小金属 +0.31%"
+      "ruleNote": "60m量比 0.38x，距MID 0.03 ATR，日线阳线站稳MID；申万小金属 +0.31%"
     },
     {
       "code": "300191.SZ",
@@ -537,14 +537,14 @@
       "commodity": "原油 (渤海/南海油气区块)",
       "price": 20.86,
       "changePct": 1.56,
-      "volRatio60m": 0.67,
+      "volRatio60m": 0.42,
       "dailyGreenAboveMid": true,
       "distFromMidAtr": 0.52,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "油气勘探开发分成权益",
       "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.67x，距MID 0.52 ATR，日线阳线站稳MID；申万石油石化 +0.74%"
+      "ruleNote": "60m量比 0.42x，距MID 0.52 ATR，日线阳线站稳MID；申万石油石化 +0.74%"
     },
     {
       "code": "688122.SH",
@@ -553,14 +553,14 @@
       "commodity": "战略金属 (高端钛合金/超导)",
       "price": 47.13,
       "changePct": 3.04,
-      "volRatio60m": 0.73,
+      "volRatio60m": 0.44,
       "dailyGreenAboveMid": true,
       "distFromMidAtr": 1.84,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "军用钛材与超导磁体寡头",
       "resonanceScore": 82,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.73x，距MID 1.84 ATR，日线阳线站稳MID；申万小金属 +0.31%"
+      "ruleNote": "60m量比 0.44x，距MID 1.84 ATR，日线阳线站稳MID；申万小金属 +0.31%"
     },
     {
       "code": "600547.SH",
@@ -569,14 +569,14 @@
       "commodity": "黄金",
       "price": 24.9,
       "changePct": 2.55,
-      "volRatio60m": 0.44,
+      "volRatio60m": 0.39,
       "dailyGreenAboveMid": true,
       "distFromMidAtr": 0.8,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "矿产金约45吨",
       "resonanceScore": 88,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "60m量比 0.44x，距MID 0.80 ATR，日线阳线站稳MID；申万黄金 +1.55%"
+      "ruleNote": "60m量比 0.39x，距MID 0.80 ATR，日线阳线站稳MID；申万黄金 +1.55%"
     }
   ],
   "fieldNotes": [
