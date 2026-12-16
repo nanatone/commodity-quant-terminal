@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 19:52:40 CST",
+  "lastUpdated": "2026-12-16 22:45:46 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -64,8 +64,8 @@
       "id": "gold_oil",
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
-      "value": "48.1x",
-      "change": "-1.1x",
+      "value": "47.1x",
+      "change": "-2.1x",
       "trend": "down",
       "signal": "工业通胀修复",
       "spark": [
@@ -75,7 +75,7 @@
         48.8,
         47.7,
         49.2,
-        48.1
+        47.1
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
     },
@@ -83,8 +83,8 @@
       "id": "cop_gold",
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
-      "value": "3.19",
-      "change": "+0.05",
+      "value": "3.22",
+      "change": "+0.08",
       "trend": "up",
       "signal": "全球制造业回暖",
       "spark": [
@@ -94,7 +94,7 @@
         3.22,
         3.17,
         3.14,
-        3.19
+        3.22
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
     }
