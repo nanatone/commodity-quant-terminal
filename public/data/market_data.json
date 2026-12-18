@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18 17:58:21 CST",
+  "lastUpdated": "2026-12-18 21:51:09 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -26,9 +26,9 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "105.99",
-      "change": "-0.07%",
-      "trend": "down",
+      "value": "106.09",
+      "change": "+0.03%",
+      "trend": "up",
       "signal": "美元偏强震荡",
       "spark": [
         105.68,
@@ -37,7 +37,7 @@
         105.82,
         106.59,
         106.06,
-        105.99
+        106.09
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -64,8 +64,8 @@
       "id": "gold_oil",
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
-      "value": "45.8x",
-      "change": "-0.3x",
+      "value": "45.3x",
+      "change": "-0.8x",
       "trend": "down",
       "signal": "工业通胀修复",
       "spark": [
@@ -75,7 +75,7 @@
         49.2,
         47.0,
         46.1,
-        45.8
+        45.3
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
     },
@@ -83,8 +83,8 @@
       "id": "cop_gold",
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
-      "value": "3.27",
-      "change": "+0.01",
+      "value": "3.28",
+      "change": "+0.02",
       "trend": "up",
       "signal": "全球制造业回暖",
       "spark": [
@@ -94,7 +94,7 @@
         3.14,
         3.2,
         3.26,
-        3.27
+        3.28
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
     }
@@ -172,7 +172,7 @@
       "structure": "Deep Back (极度升水)",
       "invLevel": "14.2%",
       "invPercentile": 14.2,
-      "invWeeklyChange": "+108.9%",
+      "invWeeklyChange": "+5.1%",
       "cycleStage": "主动去库尾声 -> 补库启动",
       "firstHandNote": "进口铜精矿TC现货指数跌破6.5美元/干吨，华东主流冶炼厂联合检修落地，下游线缆与特高压变压器排产环比+14%。",
       "forwardCurve": [
@@ -230,7 +230,7 @@
       "structure": "Contango (期货升水)",
       "invLevel": "8.4%",
       "invPercentile": 8.4,
-      "invWeeklyChange": "+0.2%",
+      "invWeeklyChange": "-19.2%",
       "cycleStage": "现货逼仓 / 供给刚性短缺",
       "firstHandNote": "几内亚铝土矿发运受雨季余波及港口检修影响，晋豫国产矿复产缓慢，西南电解铝厂冬储补库迫切，现货一口价成交跳涨。",
       "forwardCurve": [
@@ -346,7 +346,7 @@
       "structure": "Deep Back (极度升水)",
       "invLevel": "46.5%",
       "invPercentile": 46.5,
-      "invWeeklyChange": "-13.3%",
+      "invWeeklyChange": "-72.9%",
       "cycleStage": "淡季累库观察期",
       "firstHandNote": "247家钢厂高炉铁水日均产量234.5万吨，北方赶工进入尾声，贸易商冬储意愿偏谨慎，等待钢厂出台保价政策。",
       "forwardCurve": [
