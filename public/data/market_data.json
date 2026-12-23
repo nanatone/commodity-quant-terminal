@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23 18:42:41 CST",
+  "lastUpdated": "2026-12-23 22:52:58 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -553,14 +553,14 @@
       "commodity": "战略金属 (高端钛合金/超导)",
       "price": 46.86,
       "changePct": -2.13,
-      "volRatio60m": 0.75,
+      "volRatio60m": 1.01,
       "dailyGreenAboveMid": false,
       "distFromMidAtr": 0.89,
       "exp2Trend": "站上MID转强",
       "selfSufficiency": "军用钛材与超导磁体寡头",
       "resonanceScore": 68,
       "positionAction": "Wait (缩量观察)",
-      "ruleNote": "日线5日量比(兜底) 0.75x，距MID 0.89 ATR，日线收阴或未站稳MID；申万小金属 -2.19%"
+      "ruleNote": "60m量比 1.01x，距MID 0.89 ATR，日线收阴或未站稳MID；申万小金属 -2.19%"
     },
     {
       "code": "600547.SH",
