@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01 15:28:03 CST",
+  "lastUpdated": "2027-01-01 19:42:18 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -26,7 +26,7 @@
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
       "value": "107.47",
-      "change": "-0.01%",
+      "change": "-0.02%",
       "trend": "down",
       "signal": "美元偏强震荡",
       "spark": [
