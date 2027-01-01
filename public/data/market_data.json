@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 23:17:52 CST",
+  "lastUpdated": "2027-01-01 15:28:03 CST",
   "dataSource": "Tushare Pro (日线/期货/申万行业) + FRED API + Sina 60m Engine",
   "macroQuadrant": "再通胀交易窗口 / 狭义流动性充裕",
   "macroAnchors": [
@@ -7,17 +7,17 @@
       "id": "tips10y",
       "name": "10Y TIPS 实际利率",
       "code": "FRED: DFII10",
-      "value": "2.89%",
-      "change": "+2 bps",
+      "value": "2.90%",
+      "change": "+1 bps",
       "trend": "up",
       "signal": "实际利率上行·留意估值压制",
       "spark": [
-        2.87,
         2.86,
         2.86,
         2.87,
         2.87,
-        2.89
+        2.89,
+        2.9
       ],
       "desc": "实际利率下行压制美元持有成本，支撑黄金及高弹性资源品估值扩张"
     },
@@ -25,18 +25,18 @@
       "id": "dxy",
       "name": "美元指数 (DXY)",
       "code": "ICE: DXY",
-      "value": "107.01",
-      "change": "+0.03%",
-      "trend": "up",
+      "value": "107.47",
+      "change": "-0.01%",
+      "trend": "down",
       "signal": "美元偏强震荡",
       "spark": [
-        106.33,
         106.11,
         106.12,
         106.43,
         106.8,
         106.98,
-        107.01
+        107.48,
+        107.47
       ],
       "desc": "非美央行利差收窄，大宗商品计价货币压制解除"
     },
@@ -44,17 +44,17 @@
       "id": "net_liq",
       "name": "美联储净流动性",
       "code": "WALCL-TGA-ONRRP",
-      "value": "$5.90T",
-      "change": "+30B (周)",
-      "trend": "up",
-      "signal": "准备金充裕",
+      "value": "$5.84T",
+      "change": "-60B (周)",
+      "trend": "down",
+      "signal": "流动性边际收敛",
       "spark": [
-        5.84,
         5.82,
         5.83,
         5.77,
         5.87,
-        5.9
+        5.9,
+        5.84
       ],
       "desc": "TGA账户释放叠加ON RRP见底，商业银行准备金余额维持高位"
     },
@@ -62,8 +62,8 @@
       "id": "gold_oil",
       "name": "金油比 (Gold/WTI)",
       "code": "XAU / CL",
-      "value": "44.0x",
-      "change": "-1.7x",
+      "value": "44.5x",
+      "change": "-1.2x",
       "trend": "down",
       "signal": "工业通胀修复",
       "spark": [
@@ -73,7 +73,7 @@
         45.0,
         45.2,
         45.7,
-        44.0
+        44.5
       ],
       "desc": "金油比自高位回落，表明原油及工业品相对贵金属开启补涨共振"
     },
@@ -81,8 +81,8 @@
       "id": "cop_gold",
       "name": "铜金比 (Copper/Gold)",
       "code": "HG / XAU (x1000)",
-      "value": "3.69",
-      "change": "+0.26",
+      "value": "3.70",
+      "change": "+0.27",
       "trend": "up",
       "signal": "全球制造业回暖",
       "spark": [
@@ -92,7 +92,7 @@
         3.35,
         3.37,
         3.43,
-        3.69
+        3.7
       ],
       "desc": "电网CapEx与AI数据中心电力配套拉动铜需求，铜金比底部抬升"
     }
